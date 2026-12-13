@@ -1,6 +1,6 @@
 {
-  "versao": "5.0.0",
+  "versao": "5.0.3",
   "url_download": "https://github.com/gleibisom90-rgb/disparapro-updates/releases/latest",
-  "novidades": "- Modo segundo plano (Chrome invisível)\n- Notificação nativa do Windows e som ao concluir\n- Correção no envio de foto com legenda",
+  "novidades": "- Modo segundo plano (Chrome invisível)\n- Envio de foto com legenda corrigido\n- Janela responsiva com botões fixos no rodapé\n- Notificação nativa do Windows e som ao concluir",
   "obrigatoria": false
 }
